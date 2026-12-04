@@ -2,7 +2,7 @@
 
 
 **An end-to-end Big Data Engineering pipeline that takes the raw, relational Home Credit Default Risk dataset all the way from a MySQL operational database to a production-style Data Warehouse on Hadoop/Hive, and finally into a Machine Learning model that predicts loan default risk and a Power BI Dashboard for business intelligence.**
-
+![BI Dashboard](Documentation/9_BI%20Dashboard/screan.png)
 Data Link : https://www.kaggle.com/c/home-credit-default-risk
 ---
 
